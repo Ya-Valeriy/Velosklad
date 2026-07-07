@@ -1,0 +1,8 @@
+2026-07-06 15:55:38,811 - INFO - test_home_page_open_successfully - OK
+2026-07-06 15:55:57,570 - INFO - following_links_successful, https://www.velosklad.ru/velosipedy/ - OK
+2026-07-06 15:55:59,961 - INFO - following_links_successful, https://www.velosklad.ru/samokat/ - OK
+2026-07-06 15:56:01,487 - INFO - following_links_successful, https://www.velosklad.ru/velosipedy-accessory/ - OK
+2026-07-06 15:56:02,805 - INFO - following_links_successful, https://www.velosklad.ru/velosipedy-ekipirovka/ - OK
+2026-07-06 15:56:04,449 - INFO - following_links_successful, https://www.velosklad.ru/velosipedy-parts/ - OK
+2026-07-06 15:56:57,721 - INFO - test_clicking_before_adding_item_cart - OK
+2026-07-06 15:57:45,250 - INFO - test_item_added_cart - OK
