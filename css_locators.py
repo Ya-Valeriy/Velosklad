@@ -1,25 +1,19 @@
 # велосипеды
 button_velosipedy = ".header__bottom a[href*='velosipedy']"
-#button_velosipedy = "body > div.wrapper > header > div.header__container > div.header__bottom > div:nth-child(1) > div > a"
 
 # самокаты
 button_samokat = ".header__bottom a[href*='samokat']"
-#button_samokat = "body > div.wrapper > header > div.header__container > div.header__bottom > div.header__bottom-item.header__bottom_samokat > div > a"
 
 # аксессуары
 button_accessory = ".header__bottom a[href*='accessory']"
-#button_accessory = "div.header__bottom-item.header__bottom_accessory > div > a"
 
 # экипировка
 button_ekipirovka = ".header__bottom a[href*='velosipedy-ekipirovka']"
-#button_ekipirovka = "div.header__bottom > div:nth-child(4) > div > a"
 
 # запчасти
 button_parts = ".header__bottom a[href*='velosipedy-parts']"
-#button_parts = "body > div.wrapper > header > div.header__container > div.header__bottom > div.header__bottom-item.header__bottom_parts > div > a"
 
 # горные велосипеды
-#button_velosipedy_gorniye = ".header__bottom a[href*='velosipedy/type/gornye']"
 button_velosipedy_gorniye = ".menu-catalog-item-pic img"
 
 # чекбокс "В наличии"
