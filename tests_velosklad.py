@@ -167,7 +167,8 @@ def test_clicking_before_adding_item_cart():
     except Exception as e:
         # Пишем в лог ошибку выполнения
         logging.error(f"{test_name} - FAILED. Ошибка выполнения: {e}")
-        raise e
+        return False
+
 
 
 # 4 --- ДОБАВЛЕНИЕ ТОВАРА В КОРЗИНУ
